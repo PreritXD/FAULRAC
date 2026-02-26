@@ -1,0 +1,122 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Faultac Contact Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3d4a36",
+                        "background-light": "#F5F0E8",
+                        "background-dark": "#1A1714",
+                        "accent-text": "#8A8278",
+                        "divider": "#C4B49A",
+                        "dark-text": "#1A1714",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["DM Mono", "monospace"],
+                    },
+                    borderRadius: {
+                        "none": "0",
+                        "DEFAULT": "0",
+                        "lg": "0",
+                        "xl": "0",
+                        "full": "0",
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Overriding any default border-radius from Tailwind or components */
+        * {
+            border-radius: 0 !important;
+        }
+        /* Custom serif-like style for the 'Swear Display' look using Inter as fallback or system serif */
+        .swear-display {
+            font-family: 'Times New Roman', serif;
+            letter-spacing: -0.02em;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-dark-text font-mono selection:bg-primary selection:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light overflow-x-hidden max-w-[430px] mx-auto border-x border-divider/20">
+<!-- Header Section -->
+<header class="flex flex-col items-center pt-12 px-6">
+<span class="text-[11px] font-mono uppercase tracking-widest text-dark-text mb-8">— CONTACT</span>
+<h1 class="swear-display text-[48px] leading-[1.1] font-normal text-center mb-4">Let's talk.</h1>
+<p class="text-[13px] font-mono text-accent-text text-center leading-relaxed">
+                For press, wholesale, or general inquiries.
+            </p>
+</header>
+<!-- Form Section -->
+<main class="flex-1 px-6 pt-12">
+<div class="w-full h-px bg-divider mb-12"></div>
+<form action="#" class="space-y-8">
+<div class="flex flex-col gap-2">
+<label class="text-[11px] uppercase tracking-wider text-accent-text">Name</label>
+<input class="w-full border-b border-dark-text bg-transparent px-0 py-3 text-sm focus:ring-0 focus:border-primary placeholder:text-accent-text/50 font-mono border-t-0 border-x-0 outline-none" placeholder="Your full name" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-[11px] uppercase tracking-wider text-accent-text">Email</label>
+<input class="w-full border-b border-dark-text bg-transparent px-0 py-3 text-sm focus:ring-0 focus:border-primary placeholder:text-accent-text/50 font-mono border-t-0 border-x-0 outline-none" placeholder="email@address.com" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-[11px] uppercase tracking-wider text-accent-text">Message</label>
+<textarea class="w-full border border-dark-text bg-transparent p-4 text-sm focus:ring-0 focus:border-primary placeholder:text-accent-text/50 font-mono outline-none resize-none" placeholder="How can we help?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary py-5 text-white text-[12px] font-mono font-medium uppercase tracking-[0.2em] hover:opacity-90 transition-opacity" type="submit">
+                    Submit
+                </button>
+</form>
+<div class="mt-16 text-center space-y-2 pb-12">
+<p class="text-[11px] text-accent-text uppercase tracking-widest">
+                    hello@faultac.com | Instagram
+                </p>
+<p class="text-[11px] text-accent-text uppercase tracking-widest">
+                    Response within 48hrs
+                </p>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-dark-text border-t border-primary px-6 py-12">
+<div class="flex flex-col gap-8">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-4">
+<span class="text-[11px] text-accent-text uppercase tracking-widest">Navigation</span>
+<ul class="text-[11px] text-accent-text uppercase tracking-widest space-y-2">
+<li><a class="hover:text-white" href="#">Shop</a></li>
+<li><a class="hover:text-white" href="#">Journal</a></li>
+<li><a class="hover:text-white" href="#">About</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4 text-right">
+<span class="text-[11px] text-accent-text uppercase tracking-widest">Support</span>
+<ul class="text-[11px] text-accent-text uppercase tracking-widest space-y-2">
+<li><a class="hover:text-white" href="#">Shipping</a></li>
+<li><a class="hover:text-white" href="#">Returns</a></li>
+<li><a class="hover:text-white" href="#">Privacy</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-accent-text/10">
+<p class="text-[10px] text-accent-text uppercase tracking-[0.2em] text-center">
+                        © 2024 Faultac Studio. All Rights Reserved.
+                    </p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

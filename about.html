@@ -1,0 +1,152 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#C4B49A", // earth
+            "ink": "#1A1714",
+            "canvas": "#F5F0E8",
+            "bone": "#EDE8DF",
+            "background-light": "#F5F0E8",
+            "background-dark": "#1A1714",
+          },
+          fontFamily: {
+            "display": ["Playfair Display", "serif"], // Proxy for Swear Display
+            "mono": ["DM Mono", "monospace"]
+          },
+          borderRadius: {
+            "DEFAULT": "0px",
+            "lg": "0px",
+            "xl": "0px",
+            "full": "0px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    /* Strictly removing all border radius as per constraints */
+    * { border-radius: 0 !important; }
+    body { font-family: 'DM Mono', monospace; }
+    .serif-title { font-family: 'Playfair Display', serif; }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-canvas text-ink font-mono selection:bg-primary/30">
+<!-- Header / Navigation -->
+<nav class="flex items-center justify-between px-6 py-8 bg-canvas border-b border-primary">
+<div class="text-ink flex items-center">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</div>
+<h1 class="serif-title text-2xl font-black tracking-tighter uppercase">Faultac</h1>
+<div class="text-ink flex items-center">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+</div>
+</nav>
+<!-- Section 1: Hero -->
+<section class="bg-canvas px-6 pt-12 pb-16 border-b border-primary">
+<div class="flex flex-col gap-10">
+<h2 class="serif-title text-[72px] leading-[0.95] font-black text-ink tracking-[-0.04em]">
+        We build what we wish existed.
+      </h2>
+<div class="w-full aspect-[4/5] bg-bone overflow-hidden">
+<img alt="Minimalist high-end headphones on a designer wooden desk" class="w-full h-full object-cover" data-alt="Premium headphones in a studio development setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyiMYCZVW73FoEoV3r4EsYlU74SrAdI4th0Cmvw0o9nobndKN-UEaEC9as9_JrKz4dzS8owVaph-2_GM150SWhZhgxix7Dh4jVI5jjaFBQkW8lLjGhCMFHOIxxoeYrCiH6LRmaHtubfIH1GbZZQRYoahlrIl5BcmOq3kSaoUU7H5PNiddIfU9_cJk9XmOW1T9FVU22pRvdFcDUKbTKzCGutGLytl3Xpw5g7DIHx119dTXwOBKeoVFHbz-yeaIDyAbu8MmTwmI_soE"/>
+</div>
+</div>
+</section>
+<!-- Section 2: Brand Story -->
+<section class="bg-canvas px-6 py-20 max-w-4xl mx-auto">
+<div class="flex flex-col gap-8">
+<blockquote class="serif-title text-[32px] leading-tight font-bold italic border-l-4 border-primary pl-6">
+        "Obsession is our process."
+      </blockquote>
+<div class="text-[13px] leading-relaxed text-ink/90 font-mono space-y-4">
+<p>
+          Our journey began with a simple realization: the tools we used to experience sound didn't match the quality of the sound itself. Faultac is the answer to that gap—a marriage of brutalist aesthetics and uncompromising sonic performance.
+        </p>
+<p>
+          We strip away the excess. No marketing fluff, no plastic shortcuts. Every curve is intentional, every material is chosen for its structural integrity and acoustic properties. We don't design for the masses; we design for the obsessed.
+        </p>
+</div>
+</div>
+</section>
+<!-- Section 3: Values -->
+<section class="bg-bone px-6 py-20">
+<div class="flex flex-col space-y-16">
+<!-- Item 01 -->
+<div class="flex flex-col">
+<span class="text-[11px] font-mono mb-2">01</span>
+<div class="h-[1px] w-full bg-primary mb-6"></div>
+<h3 class="serif-title text-[28px] font-bold mb-4">Precision</h3>
+<p class="text-[12px] leading-normal font-mono text-ink/80 max-w-[280px]">
+          Engineering tolerances measured in microns. We believe that perfection is found in the details others ignore.
+        </p>
+</div>
+<!-- Item 02 -->
+<div class="flex flex-col">
+<span class="text-[11px] font-mono mb-2">02</span>
+<div class="h-[1px] w-full bg-primary mb-6"></div>
+<h3 class="serif-title text-[28px] font-bold mb-4">Material Truth</h3>
+<p class="text-[12px] leading-normal font-mono text-ink/80 max-w-[280px]">
+          Authentic metals and hides. We never use coatings to hide what lies beneath. If it looks like steel, it is steel.
+        </p>
+</div>
+<!-- Item 03 -->
+<div class="flex flex-col">
+<span class="text-[11px] font-mono mb-2">03</span>
+<div class="h-[1px] w-full bg-primary mb-6"></div>
+<h3 class="serif-title text-[28px] font-bold mb-4">Sonic Integrity</h3>
+<p class="text-[12px] leading-normal font-mono text-ink/80 max-w-[280px]">
+          Transparent audio reproduction that respects the artist's original intent without artificial coloration.
+        </p>
+</div>
+</div>
+</section>
+<!-- Section 4: Photography Strip -->
+<section class="flex flex-col md:flex-row w-full overflow-hidden">
+<div class="w-full h-[400px]">
+<img alt="Macro shot of headphone driver detail" class="w-full h-full object-cover" data-alt="Detailed macro shot of high-end headphone drivers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKrlZ2hKssEcuv-YI3j-DsNe8JBoMCBu3g-nJo4ztUGaQbFtdhSJgATZJULrLD_mUz0JjbnlcovPKA_VLgCs-38s6isnkE77-Ia2MBbPimxyp-Tf1vwt3ko3uK9V71-maysNMW4yRwFEpBS7uj06xuzIyICsu2VqpsY-ZF6pCKBXXKyHH2dMfgo2dg_QgN9bQkSy-nRTwa_0nlpGHGOtkYPziHhKP_uoLDsjbSf3MAGpjknLbu_u5ZYDwM7B_LePksCvmBb3n5nlk"/>
+</div>
+<div class="w-full h-[400px]">
+<img alt="Minimalist workspace with architectural tools" class="w-full h-full object-cover" data-alt="Editorial shot of designer workspace and sketches" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxEBPklrw5f1ucxQKYuWwY7kacH5kylOIaL0FOeaddJHObyFnkW6ZpMF3W-qwv1si0zeW4jMfGIy1M8m6bJlM-DiTQFfvOBDsYpunVmuFQcaG1ON7okZ52ZitgnkFMQNQVGy-l21opbvAR7tTLjcQ__pmwEqX6sc1yXOlWI7YcDxQZudjhGHLMIUpTcrXM9DZ4mMUPYCG8jULpuZ62mv_C8QzoLh9Xz5xIRmKvMd3ALlLDFNrx6EDt8uC1DLpS6m_jcaeQgI8WyK0"/>
+</div>
+<div class="w-full h-[400px]">
+<img alt="Brutalist concrete architecture lines" class="w-full h-full object-cover" data-alt="Abstract brutalist architecture in grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI8PKuLZ0R3YW2frDlbBLBFjCKXaUeYWz6iqmMQb6v57lDBtDixML4XLZ_i7dDmfWUxgBcR-Extg8Cyw653GOwN8Pii2TW_CcfZ5eZ2YoZz79W8ZgiqVgFAXoM1viOa60G2r_WJvqoKJk6QiiU9qoIuutL5cR5UKOg6ndliwTkIjoe-9Qp1uiLgAUxCOKAu_tqFQUUoovAQuj_rPwCSluKPKiC4WpgdAZgV6hpgTDOtrzmYASU8SQNg42vMN8DmPX2FF7RF31dFKc"/>
+</div>
+<div class="w-full h-[400px]">
+<img alt="Close up of premium leather and stitching" class="w-full h-full object-cover" data-alt="Close up of handcrafted leather stitching details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU5cf61XKGf6H2KSnzcC4DoaTkPWPIAfQUE4dxx4PTZVs7nlo9K1PyxwYiUNBzjGRj4NlDXH9KsUUArTARVueMsZGFxbltGSt0IglNGKjSe184RZLP49t1M49cqwy53WXnWAKCtUPf2AzRU12FPaK5vGcbo4OK3A6itK2J3Ur8dTeReCpfQgT2-o8DX8EMNsyVvCA_EHxNpM686Jd3N7YAxzwIavd8Z_71pb9YFwAQKavGOrjmqaVowRLRR2nX32FpCbng1pip7NM"/>
+</div>
+</section>
+<!-- Footer / Bottom Nav Bar -->
+<footer class="bg-canvas border-t border-primary mt-auto">
+<div class="flex gap-2 bg-canvas px-4 pb-8 pt-6">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-ink/40" href="#">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-ink/40" href="#">
+<span class="material-symbols-outlined">headphones</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-ink border-b-2 border-ink pb-2" href="#">
+<span class="material-symbols-outlined">info</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-ink/40" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+</a>
+</div>
+<div class="px-6 pb-12 text-center">
+<p class="text-[10px] uppercase tracking-widest text-primary font-bold">Faultac Studio © 2024</p>
+</div>
+</footer>
+</body></html>

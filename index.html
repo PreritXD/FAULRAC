@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Faultac | Premium Personal Audio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#1A1714",
+            canvas: "#F5F0E8",
+            bone: "#EDE8DF",
+            earth: "#C4B49A",
+            moss: "#3D4A36",
+            fog: "#8A8278",
+            white: "#FDFAF5",
+          },
+          fontFamily: {
+            display: ["Playfair Display", "serif"],
+            mono: ["DM Mono", "monospace"],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      border-radius: 0px !important;
+    }
+
+    body {
+      font-family: 'DM Mono', monospace;
+      background-color: #F5F0E8;
+      color: #1A1714;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .page-content {
+      display: none;
+    }
+
+    .page-content.active {
+      display: block;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Section transitions */
+    .section-padding {
+      padding: 120px 80px;
+    }
+
+    @media (max-width: 768px) {
+      .section-padding {
+        padding: 64px 24px;
+      }
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.7s ease-out;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="bg-canvas text-ink overflow-x-hidden">
+
+  <!-- Navigation -->
+  <nav
+    class="fixed top-0 left-0 w-full z-50 bg-canvas border-b border-earth h-16 flex items-center justify-between px-8 md:px-20">
+    <a href="#home" class="font-display italic font-bold text-2xl tracking-tighter">Faultac</a>
+    <div class="hidden md:flex gap-12 items-center">
+      <a href="#shop"
+        class="font-mono text-[11px] uppercase tracking-[0.2em] hover:text-moss transition-colors">Shop</a>
+      <a href="#about"
+        class="font-mono text-[11px] uppercase tracking-[0.2em] hover:text-moss transition-colors">About</a>
+      <a href="#contact"
+        class="font-mono text-[11px] uppercase tracking-[0.2em] hover:text-moss transition-colors">Contact</a>
+    </div>
+    <div class="flex items-center gap-6">
+      <button class="hover:text-moss"><span class="material-symbols-outlined">shopping_bag</span></button>
+      <button class="md:hidden"><span class="material-symbols-outlined">menu</span></button>
+    </div>
+  </nav>
+
+  <div id="main-content" class="pt-16">
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page-content active">
+      <!-- Hero Section -->
+      <section class="min-h-[90vh] grid grid-cols-1 md:grid-cols-2 bg-ink">
+        <div class="section-padding flex flex-col justify-center gap-8 order-2 md:order-1">
+          <p class="font-mono text-fog text-xs uppercase tracking-[0.2em]">Faultac — Model 01</p>
+          <h1 class="font-display italic text-canvas text-5xl md:text-7xl lg:text-8xl leading-[0.95] tracking-tight">
+            Sound, without compromise.
+          </h1>
+          <a href="#shop"
+            class="bg-moss text-canvas inline-block w-fit px-10 py-5 font-mono text-xs uppercase tracking-[0.2em] hover:bg-ink border border-moss transition-all duration-300">
+            Shop Now
+          </a>
+        </div>
+        <div class="relative order-1 md:order-2 h-80 md:h-auto overflow-hidden">
+          <img class="w-full h-full object-cover"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHfDYB1YFC4lKxXyiBJq_5uM7ukm897ppbMXVcpiAPnEX1GpmES1HT--2ARnwGyNvDqU0f9Ed45wni9MO1uPdgcnaqxZ62u3bPA2DwopkSBIxXarCUSk6X-Tq8xf1FonrpvQ2yx4HrWbFBcp9SzMU3JyEOGUAKeYJCp5X0GSWSGZUEq6sc-z1wMlDjLovKu-KalxV1EMfvSfsb1wgDxVzzIMMWztWno2T9PY8Cdh1cIS3BSYzAkWwL-wlG0AkV0qqwTsBITbMVW2E"
+            alt="Faultac Headphones">
+        </div>
+      </section>
+
+      <!-- Brand Statement -->
+      <section class="section-padding bg-canvas flex flex-col items-center text-center">
+        <div class="max-w-2xl border-y border-earth py-12">
+          <h2 class="font-display italic text-4xl md:text-5xl lg:text-6xl text-ink leading-tight mb-8">
+            Engineered silence. Worn obsession.
+          </h2>
+          <p class="font-mono text-fog text-sm leading-relaxed">
+            FAULTAC exists in the space between silence and sound. We build tools for those who find peace in precision
+            and power in restraint.
+          </p>
+        </div>
+      </section>
+
+      <!-- Product Grid -->
+      <section class="bg-bone section-padding">
+        <p class="font-mono text-[11px] uppercase tracking-[0.2em] mb-12">— Products</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <!-- Product 1 -->
+          <a href="#shop" class="group border-t border-earth pt-8">
+            <div class="aspect-square bg-canvas mb-6 overflow-hidden">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPnlFqWIJhMyRMGc77uOcCYhSpywobiK0ke2MPtfEpjnALFnyHNnFsQHpx717iBJ2LC_45QYZNgO1fwRwhc4N27r2L0155WAz4j1n7WWpmSyNS2yT9GXEZrTISkR06kWcPafmh30k7dmexwC1_vN6qyw7eBCj2VQ8XRHq8_y1mhzE3vpZSE-28b71Omlp6onsgNeEEVh1aUwtCWcQPl3fTe3YEblONMkVOTQ3Ve5D6OmzwDVM1XYeHYZtMBef2c3yYNCaHUr20qg4"
+                alt="Model 01">
+            </div>
+            <p class="font-mono text-[10px] text-fog uppercase tracking-widest mb-1">Model 01</p>
+            <h3 class="font-display text-2xl mb-2">Obsidian Reference</h3>
+            <p class="font-mono text-sm">$649 USD</p>
+          </a>
+          <!-- Product 2 -->
+          <a href="#shop" class="group border-t border-earth pt-8">
+            <div class="aspect-square bg-canvas mb-6 overflow-hidden">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrHi6Vxyb1sK6VzXEMOXaa6gX6HISKP20_Wk4GyEilblmCjkLNHJhUpvNVtHa1iNFXEDgxBPQhAnM76AM0fJPtCSqixPvaeIs_kPHIJUootkZuNH_1a2lSue0Q5wADF-DYwdLYr3l1_HoB6IRegqMW7REIqoDOLF1AYR4gamvGgwHfVbKAJW0uacItnTEBMRGDZW4KCPlFcFyujruyWGGOAGKPBSsuub9rILFYyPmtmJjqoy22bX-tXMt5MuccUSjJfrQAAf6BCi0"
+                alt="Model 02">
+            </div>
+            <p class="font-mono text-[10px] text-fog uppercase tracking-widest mb-1">Model 02</p>
+            <h3 class="font-display text-2xl mb-2">Studio Moss</h3>
+            <p class="font-mono text-sm">$580 USD</p>
+          </a>
+          <!-- Product 3 -->
+          <a href="#shop" class="group border-t border-earth pt-8">
+            <div class="aspect-square bg-canvas mb-6 overflow-hidden">
+              <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVeSh7Q5EQoOX-SZH2TvgyeD4VmsBFH1gv9KeGNoU-D1CArnEOhRorl2HPDhcqrncBB5nLu0lu50CYHG7pF12RKRYtYNrPMtNcoztIet4kOZVqiZi0vBBNd2msBDSW8fh0Zo2eQNSy_ixkGyo0pQ48ue9sZYCRGvWkJ-VeLhRQIDZ3QFrWWHNvCBngMz0pDUXJjmZH9unC349GMqJ1th6cgDau_sFZpy04nEJxuksWlnPsGu3idFuRbCqTmwfute5J7RrjxDhW060"
+                alt="Model 03">
+            </div>
+            <p class="font-mono text-[10px] text-fog uppercase tracking-widest mb-1">Model 03</p>
+            <h3 class="font-display text-2xl mb-2">Travel Wireless</h3>
+            <p class="font-mono text-sm">$349 USD</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Craftsmanship Strip -->
+      <section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+        <img class="absolute inset-0 w-full h-full object-cover brightness-[0.4]"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEAOIGAUdtd20Waq1Qk5T5wfaLATCMlNP1LwkvORWLYZ2LeRJlU9EaYq3tB3rF8qvS0RNiz89zdNXcJaIMjEYakaoik0eByCsFT45GclR64kiQG7OGy1YpADr8w0b_Yri7bYzzcw3covzeY0kAaoK2iAOqbAg-iWh1q59CwK8fE4jbIV_LJ1f1sk8S4jsvmwnMeuahGRV4HP_w9e_Zev2sUpCIFy1-86oDQrECEOn-XE4ScR6D1XOKTV17lZztRURA1DZhZV8uXT4"
+          alt="Craftsmanship">
+        <h2 class="relative font-display text-white text-6xl md:text-9xl leading-none italic tracking-tighter">Made
+          Different.</h2>
+      </section>
+
+      <!-- Email Capture -->
+      <section class="section-padding bg-ink text-canvas flex flex-col items-center">
+        <div class="max-w-md w-full text-center space-y-8">
+          <h2 class="font-display text-4xl italic">Hear it first.</h2>
+          <p class="font-mono text-fog text-xs uppercase tracking-[0.2em]">Early access, product drops, and nothing
+            more.</p>
+          <div class="flex flex-col md:flex-row gap-0">
+            <input type="email" placeholder="Email Address"
+              class="bg-transparent border border-fog px-6 py-4 font-mono text-xs w-full focus:outline-none focus:border-canvas transition-colors">
+            <button
+              class="bg-moss text-canvas px-8 py-4 font-mono text-xs uppercase tracking-widest border border-moss hover:bg-ink transition-colors shrink-0">Join</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PRODUCT DETAIL PAGE -->
+    <div id="shop" class="page-content">
+      <section class="grid grid-cols-1 md:grid-cols-2">
+        <!-- Gallery -->
+        <div
+          class="bg-canvas md:sticky md:top-16 md:h-[calc(100vh-64px)] p-8 md:p-20 overflow-hidden flex flex-col gap-8">
+          <div class="flex-1 bg-white flex items-center justify-center p-12">
+            <img id="main-product-img" class="max-h-full object-contain"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ0Q-xlcV_pEOqWnNg23TZTsms6GCMdohbhh0Er-UylFNtLUbHs__mvu_OI8i_UH5iMfMSEvbyN8NJbYIAn1AR2k5ck--HXHZ58TuHAh698ah5YBiZFADNr4vQVhNFXzQmFe0mW4TNmKN7lN9k2PDcorOvdaZzWj4fPznvJzg7NcqNCQaRqg4c55VwAWo8EbDZGsbA6gyiwqU6q-vSQjz3BK6S62SIoqmtzWqcFIRg7IzP9kFk7QdSHTX3cj95nxJrUG5csHQh-W0"
+              alt="Product">
+          </div>
+          <div class="flex gap-4 overflow-x-auto no-scrollbar">
+            <img class="w-20 h-20 object-cover border-2 border-ink cursor-pointer"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAkepUeQEUwydHVobhOmC5Ir9I9dA6D9Sy-5txPrkioHfGsYjOkw1O6K9aL_fD4GZ8zLWTuTqPdrYc3E843rcl9P9mC8W3DbaVjzVUeCcoE9F5lrvg-_YQ__lCd53K6OhELxxV-xIYm9_pKncTl2l6tYF0sxKjsXJfgZXyRFlc0YnrE9EcmZ7Kf0GBd1MSGSf1EeknwTyloR3ixqB5UpvtA3Y71KHpR_FuvQ2Gt_QNrV7dx5rcRQ5DaO7j7ZztKEX79QqaFGwLf84"
+              alt="Thumb 1">
+            <img class="w-20 h-20 object-cover border border-earth opacity-50 cursor-pointer"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9azQs2pDybZWJh-_kYGCPVLvG9vWb3D_OMjBCHCs-eB9zIHAEFW9vmdmHwEK6-s6gj3hWm2rutS7OywgLvXqAODX1tWmaTBqFU5johe-exAVcBYcExfScbXLwrpweZhV7zwlOu0zPMz796lA13mcYspmo-AWMsRGH6e40UtWOKcDrKH8cuM4A7qB4T-Hss4kqH73SBKhoLgjMVvka3NxbztMw_OI2HljipIE8Io4JZ2SL9b7ztKpCAAX7EaN3DHWAR9MnqZy3Vgw"
+              alt="Thumb 2">
+            <img class="w-20 h-20 object-cover border border-earth opacity-50 cursor-pointer"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC68rRwpNo712D2uDgzqOnUQiOGYjx7uC7fSYgQQCnsXEX_LCD2Yq4FsIJyqxT6PTigiLmE2J7a8lUCPy4gRWkfKl3O7Rki2f7Y-Av9Dkarl603aKBBnTEg0pvkFVI4QlZk1fZh5DAonsqkmNt9UQdEaGkxWYr_R0qewH0-L5IC_AS-ygT6Tk-gqGp-VDXDpbqfXIt5-qLBiqY93psE_rWVswvvFI6e9P5_foeX9eeQ5MxhwIf4d8OaYD6CuO1MrpSwtO87l0qG84"
+              alt="Thumb 3">
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="section-padding space-y-12">
+          <div class="space-y-4">
+            <p class="font-mono text-fog text-[11px] uppercase tracking-widest">Faultac — Model 01</p>
+            <h1 class="font-display text-5xl md:text-6xl text-ink leading-[0.9]">Reference Open-Back</h1>
+            <div class="w-full h-px bg-earth"></div>
+            <p class="font-mono text-lg tracking-tight">$649 USD</p>
+          </div>
+
+          <div class="space-y-6">
+            <div class="space-y-2">
+              <p class="font-mono text-[10px] uppercase text-fog">Finish / Onyx Black</p>
+              <div class="flex gap-3">
+                <button class="w-8 h-8 bg-ink border-2 border-ink ring-2 ring-offset-2 ring-ink"></button>
+                <button class="w-8 h-8 bg-fog border border-earth"></button>
+                <button class="w-8 h-8 bg-earth border border-earth"></button>
+              </div>
+            </div>
+
+            <div class="flex items-center border border-earth w-fit px-6 py-3 gap-10">
+              <button class="font-mono text-sm hover:text-moss">−</button>
+              <span class="font-mono text-sm">1</span>
+              <button class="font-mono text-sm hover:text-moss">+</button>
+            </div>
+
+            <button
+              class="w-full bg-moss text-canvas py-5 font-mono text-sm uppercase tracking-widest border border-moss hover:bg-ink transition-colors">
+              Add to Cart
+            </button>
+
+            <p class="text-center font-mono text-[10px] text-fog lowercase tracking-widest italic">
+              Free shipping over $100 · 30-day returns
+            </p>
+          </div>
+
+          <div class="border-t border-earth divide-y divide-earth">
+            <div class="py-6 flex justify-between items-center group cursor-pointer">
+              <div class="space-y-1">
+                <span class="font-mono text-[10px] text-fog">01</span>
+                <h3 class="font-display text-2xl group-hover:italic transition-all">Acoustics</h3>
+              </div>
+              <span class="material-symbols-outlined">add</span>
+            </div>
+            <div class="py-6 flex justify-between items-center group cursor-pointer">
+              <div class="space-y-1">
+                <span class="font-mono text-[10px] text-fog">02</span>
+                <h3 class="font-display text-2xl group-hover:italic transition-all">Materials</h3>
+              </div>
+              <span class="material-symbols-outlined">add</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="w-full h-[60vh]">
+        <img class="w-full h-full object-cover grayscale"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzo3ff9s0DGdrhpJPAAd6muoCGaso_VcqPR3h8pTgdHeB8x1z6xKA1IeUYVb3XOJytXuaLn9jxaCnOXNAD9-OBBkiwu6I0fdvnSj45UWyxqZU4P58qCugAPQQZPwqIcMJEjtzuijKMDrxKewio7LHkWvvs1AKWF_BRuwbs5rot7-P8WojRo1T3t-CK0Fsg6POsclpI2n4HXllBf-ZlPpwks2mQnAX7xt1pGYZqzZ08qNZ2ZC4o8DclNyX-9hXgnUy_xJS_j0j1LZU"
+          alt="Lifestyle">
+      </section>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page-content">
+      <section class="section-padding bg-canvas border-b border-earth">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-end">
+          <h2 class="font-display text-6xl md:text-8xl leading-[0.9] italic tracking-tighter">We build what we wish
+            existed.</h2>
+          <div class="aspect-[4/5] bg-bone overflow-hidden">
+            <img class="w-full h-full object-cover grayscale"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyiMYCZVW73FoEoV3r4EsYlU74SrAdI4th0Cmvw0o9nobndKN-UEaEC9as9_JrKz4dzS8owVaph-2_GM150SWhZhgxix7Dh4jVI5jjaFBQkW8lLjGhCMFHOIxxoeYrCiH6LRmaHtubfIH1GbZZQRYoahlrIl5BcmOq3kSaoUU7H5PNiddIfU9_cJk9XmOW1T9FVU22pRvdFcDUKbTKzCGutGLytl3Xpw5g7DIHx119dTXwOBKeoVFHbz-yeaIDyAbu8MmTwmI_soE"
+              alt="Studio">
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding max-w-4xl mx-auto space-y-12">
+        <blockquote class="font-display text-4xl leading-tight border-l-4 border-earth pl-8 italic font-bold">
+          "Obsession is our process."
+        </blockquote>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 font-mono text-[13px] leading-relaxed">
+          <p>Faultac began with a single realization: the tools we used to experience sound didn't match the quality of
+            the sound itself. We are a marriage of brutalist aesthetics and uncompromising sonic performance.</p>
+          <p>We strip away the excess. No marketing fluff, no plastic shortcuts. Every curve is intentional, every
+            material chosen for its structural integrity. We don't design for the masses—we design for the obsessed.</p>
+        </div>
+      </section>
+
+      <section class="bg-bone section-padding">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-20">
+          <div class="space-y-4">
+            <span class="font-mono text-[11px] text-fog">01</span>
+            <div class="h-px bg-earth w-full"></div>
+            <h3 class="font-display text-3xl italic">Precision</h3>
+            <p class="font-mono text-xs text-fog max-w-xs">Engineering tolerances measured in microns. We found
+              perfection where others stopped looking.</p>
+          </div>
+          <div class="space-y-4">
+            <span class="font-mono text-[11px] text-fog">02</span>
+            <div class="h-px bg-earth w-full"></div>
+            <h3 class="font-display text-3xl italic">Material Truth</h3>
+            <p class="font-mono text-xs text-fog max-w-xs">Authentic metals and handcrafted leathers. We never use
+              coatings to hide what lies beneath.</p>
+          </div>
+          <div class="space-y-4">
+            <span class="font-mono text-[11px] text-fog">03</span>
+            <div class="h-px bg-earth w-full"></div>
+            <h3 class="font-display text-3xl italic">Sonic Integrity</h3>
+            <p class="font-mono text-xs text-fog max-w-xs">Transparent audio reproduction that respects the artist's
+              original intent without artificial coloration.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact" class="page-content">
+      <section class="section-padding flex flex-col items-center">
+        <div class="max-w-xl w-full space-y-16">
+          <header class="text-center space-y-4">
+            <p class="font-mono text-[11px] uppercase tracking-[0.2em]">— Contact</p>
+            <h1 class="font-display text-6xl italic leading-none">Let's talk.</h1>
+            <p class="font-mono text-fog text-sm">For press, wholesale, or general inquiries.</p>
+          </header>
+
+          <div class="w-full h-px bg-earth"></div>
+
+          <form class="space-y-10">
+            <div class="space-y-2 group">
+              <label
+                class="font-mono text-[10px] uppercase text-fog group-focus-within:text-ink transition-colors">Name</label>
+              <input type="text" placeholder="Your full name"
+                class="w-full bg-transparent border-b border-ink py-4 font-mono text-sm placeholder:text-fog/40 focus:outline-none focus:border-moss transition-colors">
+            </div>
+            <div class="space-y-2 group">
+              <label
+                class="font-mono text-[10px] uppercase text-fog group-focus-within:text-ink transition-colors">Email</label>
+              <input type="email" placeholder="example@domain.com"
+                class="w-full bg-transparent border-b border-ink py-4 font-mono text-sm placeholder:text-fog/40 focus:outline-none focus:border-moss transition-colors">
+            </div>
+            <div class="space-y-2 group">
+              <label
+                class="font-mono text-[10px] uppercase text-fog group-focus-within:text-ink transition-colors">Message</label>
+              <textarea rows="4" placeholder="How can we help?"
+                class="w-full bg-transparent border border-ink p-4 font-mono text-sm placeholder:text-fog/40 focus:outline-none focus:border-moss transition-colors resize-none"></textarea>
+            </div>
+            <button
+              class="w-full bg-moss text-canvas py-6 font-mono text-xs uppercase tracking-[0.2em] hover:bg-ink transition-colors">Submit
+              Request</button>
+          </form>
+
+          <div class="text-center font-mono text-[10px] text-fog uppercase tracking-[0.2em] space-y-2">
+            <p>hello@faultac.com | Instagram</p>
+            <p>Response within 48hrs</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-ink text-fog section-padding border-t border-moss/20">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-16">
+      <div class="md:col-span-2 space-y-6">
+        <h2 class="font-display text-canvas italic text-3xl">Faultac</h2>
+        <p class="font-mono text-xs leading-relaxed max-w-sm">High-fidelity tools for the uncompromising listener.
+          Designed in Stockholm. Assembled by hand.</p>
+      </div>
+      <div class="space-y-6">
+        <p class="font-mono text-canvas text-[11px] uppercase tracking-widest">Navigation</p>
+        <ul class="font-mono text-[11px] uppercase tracking-widest space-y-4">
+          <li><a href="#shop" class="hover:text-canvas transition-colors">Shop</a></li>
+          <li><a href="#about" class="hover:text-canvas transition-colors">About</a></li>
+          <li><a href="#contact" class="hover:text-canvas transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div class="space-y-6">
+        <p class="font-mono text-canvas text-[11px] uppercase tracking-widest">Support</p>
+        <ul class="font-mono text-[11px] uppercase tracking-widest space-y-4">
+          <li><a href="#" class="hover:text-canvas transition-colors">Shipping</a></li>
+          <li><a href="#" class="hover:text-canvas transition-colors">Returns</a></li>
+          <li><a href="#" class="hover:text-canvas transition-colors">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-20 pt-10 border-t border-fog/10 flex flex-col md:flex-row justify-between items-center gap-6">
+      <p class="font-mono text-[10px] uppercase tracking-widest">© 2025 Faultac Studio. All Rights Reserved.</p>
+      <p class="font-mono text-[10px] uppercase tracking-widest">Designed in Stockholm. Assembled with intent.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Router Function
+    function handleRoute() {
+      const hash = window.location.hash || '#home';
+      const pages = document.querySelectorAll('.page-content');
+
+      pages.forEach(page => {
+        if ('#' + page.id === hash) {
+          page.classList.add('active');
+        } else {
+          page.classList.remove('active');
+        }
+      });
+
+      // Intersection Observer trigger for fade-ups
+      initAnimations();
+
+      // Scroll to top
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    // Simple Animation Handler
+    function initAnimations() {
+      const targets = document.querySelectorAll('.page-content.active .fade-up');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      targets.forEach(t => observer.observe(t));
+    }
+
+    window.addEventListener('hashchange', handleRoute);
+    window.addEventListener('load', handleRoute);
+
+    // Initial setup for sections that might need staggered entry
+    document.querySelectorAll('section > *').forEach(el => {
+      el.classList.add('fade-up');
+    });
+  </script>
+</body>
+
+</html>
